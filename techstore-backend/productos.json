@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "nombre": "Samsung Galaxy S26 Ultra",
+        "precio": 1499990,
+        "precioOferta": 1299990,
+        "oferta": true,
+        "imagen": "/images/samsung-s26.jpg",
+        "valoracion": 5
+    },
+    {
+        "id": 2,
+        "nombre": "Notebook Gamer ROG Zephyrus Duo",
+        "precio": 3499990,
+        "imagen": "/images/rog-duo.jpg",
+        "valoracion": 4
+    },
+    {
+        "id": 3,
+        "nombre": "Monitor Curvo 34 Ultrawide 4K 165Hz",
+        "precio": 599990,
+        "precioOferta": 499990,
+        "oferta": true,
+        "imagen": "/images/monitor-ultrawide.jpg",
+        "valoracion": 5
+    },
+    {
+        "id": 4,
+        "nombre": "Mouse Logitech MX Master 4",
+        "precio": 129990,
+        "imagen": "/images/mx-master-4.jpg",
+        "valoracion": 3
+    },
+    {
+        "id": 5,
+        "nombre": "SteelSeries Apex Pro TKL Wireless Gen 3",
+        "precio": 249990,
+        "imagen": "/images/apex-pro.jpg",
+        "valoracion": 5
+    },
+    {
+        "id": 6,
+        "nombre": "Gigabyte GeForce RTX 5080 GAMING OC 16G",
+        "precio": 1899990,
+        "imagen": "/images/rtx-5080.jpg",
+        "valoracion": 5
+    },
+    {
+        "id": 7,
+        "nombre": "Silla Cougar Titan Pro V2 Gold F",
+        "precio": 449990,
+        "imagen": "/images/cougar-titan.jpg",
+        "valoracion": 4
+    },
+    {
+        "id": 8,
+        "nombre": "Audífonos Astro A50 X",
+        "precio": 349990,
+        "imagen": "/images/astro-a50.jpg",
+        "valoracion": 5
+    }
+]
